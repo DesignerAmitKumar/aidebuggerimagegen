@@ -1,0 +1,5 @@
+{
+  "name": "AI Debugger Pro",
+  "description": "An application allowing users to edit images using text prompts with Gemini 2.5 Flash Image, and generate on-demand merch mockups by overlaying logos on product shots.",
+  "requestFramePermissions": []
+}
